@@ -4,7 +4,7 @@ permalink: /support
 ---
 # Harbor Pines Support
 
-Need help or found a bug? Email **SUPPORT_EMAIL**. Please include your device model and iOS version, and what happened
+Need help or found a bug? Email **[predictionengine@outlook.com](mailto:predictionengine@outlook.com)**. Please include your device model and iOS version, and what happened
 just before the problem.
 
 ## Common questions

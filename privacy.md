@@ -20,4 +20,4 @@ Harbor Pines does not collect any data about you.
 
 If this policy ever changes, the new version will be posted on this page with a new effective date.
 
-**Questions:** SUPPORT_EMAIL
+**Questions:** [predictionengine@outlook.com](mailto:predictionengine@outlook.com)
